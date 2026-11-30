@@ -1382,7 +1382,7 @@
             "id": 600764100,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T01:21:13Z",
+            "last_commit": "2026-11-29T11:59:36Z",
             "open_issues": 15,
             "owner": "EINDEX",
             "repo": "logseq-copilot",
@@ -1639,7 +1639,7 @@
                 "open_issues": 33,
                 "owner": "sawhney17",
                 "repo": "logseq-citation-manager",
-                "stars": 80,
+                "stars": 81,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:58.328Z"
@@ -2034,7 +2034,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:58:14.839Z",
+    "last_updated": "2026-11-30T04:31:31.538Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Logseq resources created by the community <3",
